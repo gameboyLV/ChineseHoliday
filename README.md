@@ -38,3 +38,22 @@ ChineseHoliday.isWorkingDay(LocalDate.now())
 #### check whether a time is working time
 
 ChineseHoliday.isWorkingTime(LocalDateTime.now())
+
+
+## Python
+
+#### get holidays by year
+
+ChineseHoliday.get_holiday(2020)
+
+#### get holidays by month
+
+ChineseHoliday.get_holiday(2020, 1)
+
+#### check whether a date is working day
+
+ChineseHoliday.is_working_day(date.today())
+
+#### check whether a time is working time
+
+ChineseHoliday.is_working_time(datetime.now())
